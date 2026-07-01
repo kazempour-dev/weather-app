@@ -1,0 +1,291 @@
+* {
+  /* Selects all elements */
+  box-sizing: border-box;
+  /* Includes padding and border inside element width */
+  margin: 0;
+  /* Removes default margin */
+  padding: 0;
+  /* Removes default padding */
+}
+
+body {
+  /* Styles the full page */
+  font-family: Arial, sans-serif;
+  /* Sets a simple font */
+  min-height: 100vh;
+  /* Makes body at least full screen height */
+  background: linear-gradient(160deg, #1e3a8a, #38bdf8);
+  /* Creates a modern blue gradient background */
+  display: flex;
+  /* Enables flexbox */
+  justify-content: center;
+  /* Centers content horizontally */
+  align-items: center;
+  /* Centers content vertically */
+  padding: 20px;
+  /* Adds space around the app */
+}
+
+.app {
+  /* Main app wrapper */
+  width: 100%;
+  /* Uses full available width */
+  max-width: 430px;
+  /* Limits app width on large screens */
+}
+
+.card {
+  /* Main card design */
+  background: rgba(255, 255, 255, 0.95);
+  /* Adds a soft white background */
+  border-radius: 28px;
+  /* Rounds card corners */
+  padding: 24px;
+  /* Adds inner spacing */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  /* Adds a modern shadow */
+}
+
+.top {
+  /* Top area layout */
+  display: flex;
+  /* Places title and logo side by side */
+  justify-content: space-between;
+  /* Pushes items apart */
+  align-items: center;
+  /* Aligns items vertically */
+  margin-bottom: 22px;
+  /* Adds space below top section */
+}
+
+.top h1 {
+  /* App title */
+  font-size: 30px;
+  /* Sets title size */
+  color: #0f172a;
+  /* Sets dark text color */
+}
+
+.top p {
+  /* Subtitle */
+  color: #64748b;
+  /* Sets gray text color */
+  margin-top: 4px;
+  /* Adds space above subtitle */
+}
+
+.logo {
+  /* Weather logo */
+  font-size: 42px;
+  /* Makes logo larger */
+}
+
+.search {
+  /* Search area */
+  display: flex;
+  /* Places input and button side by side */
+  gap: 10px;
+  /* Adds space between input and button */
+  margin-bottom: 12px;
+  /* Adds space below search area */
+}
+
+input {
+  /* City input */
+  flex: 1;
+  /* Makes input take available space */
+  border: 1px solid #cbd5e1;
+  /* Adds light border */
+  border-radius: 14px;
+  /* Rounds input corners */
+  padding: 13px;
+  /* Adds inner spacing */
+  font-size: 15px;
+  /* Sets text size */
+  outline: none;
+  /* Removes default focus outline */
+}
+
+input:focus {
+  /* Input focus style */
+  border-color: #2563eb;
+  /* Changes border color when active */
+}
+
+button {
+  /* Search button */
+  border: none;
+  /* Removes default border */
+  border-radius: 14px;
+  /* Rounds button corners */
+  background: #2563eb;
+  /* Sets button color */
+  color: white;
+  /* Sets button text color */
+  padding: 13px 16px;
+  /* Adds button spacing */
+  font-size: 15px;
+  /* Sets button text size */
+  cursor: pointer;
+  /* Shows pointer on hover */
+}
+
+button:hover {
+  /* Button hover effect */
+  background: #1d4ed8;
+  /* Makes button darker */
+}
+
+.message {
+  /* Message text */
+  min-height: 22px;
+  /* Prevents layout jumping */
+  color: #dc2626;
+  /* Sets error color */
+  font-size: 14px;
+  /* Sets message size */
+  text-align: center;
+  /* Centers message */
+}
+
+.main-weather {
+  /* Main weather area */
+  text-align: center;
+  /* Centers text */
+  margin-top: 12px;
+  /* Adds top spacing */
+  padding: 20px;
+  /* Adds inner spacing */
+  border-radius: 22px;
+  /* Rounds corners */
+  background: #eff6ff;
+  /* Adds light blue background */
+}
+
+#cityName {
+  /* City name */
+  font-size: 24px;
+  /* Sets city name size */
+  color: #0f172a;
+  /* Sets dark text color */
+}
+
+.icon {
+  /* Weather icon */
+  font-size: 72px;
+  /* Makes icon large */
+  margin: 12px 0;
+  /* Adds vertical spacing */
+}
+
+.temp {
+  /* Temperature */
+  font-size: 52px;
+  /* Makes temperature large */
+  font-weight: bold;
+  /* Makes temperature bold */
+  color: #0f172a;
+  /* Sets dark text color */
+}
+
+.status {
+  /* Weather status */
+  color: #475569;
+  /* Sets gray text color */
+  margin-top: 6px;
+  /* Adds top spacing */
+}
+
+.details {
+  /* Details section */
+  display: grid;
+  /* Uses grid layout */
+  grid-template-columns: 1fr 1fr;
+  /* Creates two equal columns */
+  gap: 12px;
+  /* Adds gap between boxes */
+  margin-top: 18px;
+  /* Adds top spacing */
+}
+
+.box {
+  /* Detail box */
+  background: #f8fafc;
+  /* Adds light background */
+  border-radius: 18px;
+  /* Rounds box corners */
+  padding: 16px;
+  /* Adds inner spacing */
+  text-align: center;
+  /* Centers box content */
+}
+
+.box span {
+  /* Detail label */
+  display: block;
+  /* Places label on its own line */
+  color: #64748b;
+  /* Sets gray color */
+  font-size: 14px;
+  /* Sets label size */
+  margin-bottom: 6px;
+  /* Adds space below label */
+}
+
+.box strong {
+  /* Detail value */
+  color: #0f172a;
+  /* Sets dark color */
+  font-size: 18px;
+  /* Sets value size */
+}
+
+.forecast {
+  /* Forecast section */
+  margin-top: 22px;
+  /* Adds top spacing */
+}
+
+.forecast h3 {
+  /* Forecast title */
+  color: #0f172a;
+  /* Sets title color */
+  margin-bottom: 12px;
+  /* Adds bottom spacing */
+}
+
+.forecast-item {
+  /* Single forecast row */
+  display: flex;
+  /* Places items in a row */
+  justify-content: space-between;
+  /* Adds space between row items */
+  align-items: center;
+  /* Aligns items vertically */
+  background: #f1f5f9;
+  /* Adds light background */
+  border-radius: 16px;
+  /* Rounds row corners */
+  padding: 13px;
+  /* Adds inner spacing */
+  margin-bottom: 10px;
+  /* Adds space between rows */
+  color: #0f172a;
+  /* Sets text color */
+}
+
+@media (max-width: 480px) {
+  /* Styles for small screens */
+
+  .search {
+    /* Search area on mobile */
+    flex-direction: column;
+    /* Places input and button under each other */
+  }
+
+  .temp {
+    /* Temperature on mobile */
+    font-size: 44px;
+    /* Reduces temperature size */
+  }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<!-- Defines the document type as HTML5 -->
+
+<html lang="en">
+<!-- Starts the HTML document and sets the language to English -->
+
+<head>
+<!-- Starts the head section -->
+
+  <meta charset="UTF-8">
+  <!-- Allows the page to support different characters -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Makes the website responsive on mobile devices -->
+
+  <title>SkyCast Weather</title>
+  <!-- Sets the browser tab title -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Connects the CSS file -->
+
+</head>
+<!-- Ends the head section -->
+
+<body>
+<!-- Starts the visible page content -->
+
+  <main class="app">
+  <!-- Main container of the app -->
+
+    <section class="card">
+    <!-- Main weather card -->
+
+      <div class="top">
+      <!-- Top section of the card -->
+
+        <div>
+        <!-- Text container -->
+
+          <h1>SkyCast</h1>
+          <!-- App title -->
+
+          <p>Simple weather forecast</p>
+          <!-- Small app description -->
+
+        </div>
+        <!-- Ends text container -->
+
+        <span class="logo">☁️</span>
+        <!-- Small weather logo -->
+
+      </div>
+      <!-- Ends top section -->
+
+      <div class="search">
+      <!-- Search section -->
+
+        <input id="cityInput" type="text" placeholder="Search city...">
+        <!-- Input for city name -->
+
+        <button id="searchBtn">Search</button>
+        <!-- Search button -->
+
+      </div>
+      <!-- Ends search section -->
+
+      <p id="message" class="message"></p>
+      <!-- Message area for errors or loading -->
+
+      <div class="main-weather">
+      <!-- Main weather information section -->
+
+        <h2 id="cityName">Geneva</h2>
+        <!-- City name -->
+
+        <div id="weatherIcon" class="icon">🌤️</div>
+        <!-- Weather icon -->
+
+        <p id="temperature" class="temp">--°C</p>
+        <!-- Temperature -->
+
+        <p id="weatherText" class="status">Search a city to see weather</p>
+        <!-- Weather status text -->
+
+      </div>
+      <!-- Ends main weather section -->
+
+      <div class="details">
+      <!-- Weather details section -->
+
+        <div class="box">
+        <!-- Humidity box -->
+
+          <span>Humidity</span>
+          <!-- Humidity label -->
+
+          <strong id="humidity">--%</strong>
+          <!-- Humidity value -->
+
+        </div>
+        <!-- Ends humidity box -->
+
+        <div class="box">
+        <!-- Wind box -->
+
+          <span>Wind</span>
+          <!-- Wind label -->
+
+          <strong id="wind">-- km/h</strong>
+          <!-- Wind value -->
+
+        </div>
+        <!-- Ends wind box -->
+
+      </div>
+      <!-- Ends details section -->
+
+      <div class="forecast">
+      <!-- Forecast section -->
+
+        <h3>Next 3 Days</h3>
+        <!-- Forecast title -->
+
+        <div id="forecastList"></div>
+        <!-- Forecast items will be added here by JavaScript -->
+
+      </div>
+      <!-- Ends forecast section -->
+
+    </section>
+    <!-- Ends main weather card -->
+
+  </main>
+  <!-- Ends app container -->
+
+  <script src="script.js"></script>
+  <!-- Connects the JavaScript file -->
+
+</body>
+<!-- Ends body -->
+
+</html>
+<!-- Ends HTML document -->
